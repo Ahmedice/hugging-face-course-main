@@ -13,4 +13,19 @@
     title: Transformers، ماذا يمكنهم أن يفعلوا؟
   - local: chapter1/4
     title: كيف تعمل Transformers؟
+  - local: chapter1/5
+    title: كيف تحل مكتبة 🤗 Transformers المهام
+  - local: chapter1/6
+    title: بنى Transformer
+  - local: chapter1/7
+    title: اختبار غير مُقيّم
+  - local: chapter1/8
+    title: تعمق في Text Generation Inference مع LLMs
+  - local: chapter1/9
+    title: التحيّز والقيود
+  - local: chapter1/10
+    title: خلاصة
+  - local: chapter1/11
+    title: وقت الامتحان!
+    quiz: 1
 EOF
