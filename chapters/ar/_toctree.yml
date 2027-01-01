@@ -1,0 +1,16 @@
+- title: 0.الإعداد
+  sections:
+  - local: chapter0/1
+    title: مقدمة
+
+- title: 1. نماذج Transformer
+  sections:
+  - local: chapter1/1
+    title: مقدمة
+  - local: chapter1/2
+    title: معالجة اللغة الطبيعية ونماذج اللغة الكبيرة
+  - local: chapter1/3
+    title: Transformers، ماذا يمكنهم أن يفعلوا؟
+  - local: chapter1/4
+    title: كيف تعمل Transformers؟
+EOF

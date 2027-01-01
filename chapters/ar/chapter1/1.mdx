@@ -1,0 +1,161 @@
+<div dir="rtl" style="direction:rtl;text-align:right;">
+
+# مقدمة[[introduction]]
+
+<CourseFloatingBanner
+    chapter={1}
+    classNames="absolute z-10 right-0 top-0"
+/>
+
+## مرحبًا بك في دورة 🤗![[welcome-to-the-course]]
+
+<Youtube id="00GKzGyWFEs" />
+
+ستعلّمك هذه الدورة حول نماذج اللغة الكبيرة (LLMs) ومعالجة اللغة الطبيعية (NLP) باستخدام مكتبات من منظومة [Hugging Face](https://huggingface.co/) — [🤗 Transformers](https://github.com/huggingface/transformers)، [🤗 Datasets](https://github.com/huggingface/datasets)، [🤗 Tokenizers](https://github.com/huggingface/tokenizers)، و [🤗 Accelerate](https://github.com/huggingface/accelerate) — بالإضافة إلى [Hugging Face Hub](https://huggingface.co/models).
+
+سنغطي أيضًا مكتبات خارج منظومة Hugging Face. إنها مساهمات رائعة في مجتمع الذكاء الاصطناعي وأدوات مفيدة جدًا.
+
+الدورة مجانية تمامًا وبدون إعلانات.
+
+## فهم NLP و LLMs[[understanding-nlp-and-llms]]
+
+بينما كانت هذه الدورة مركزة في الأصل على NLP (معالجة اللغة الطبيعية)، فقد تطورت للتركيز على نماذج اللغة الكبيرة (LLMs)، التي تمثل أحدث تطور في هذا المجال.
+
+**ما الفرق؟**
+- **NLP (معالجة اللغة الطبيعية)** هو المجال الأوسع الذي يركز على تمكين الحواسيب من فهم اللغة البشرية وتفسيرها وتوليدها. تشمل NLP العديد من التقنيات والمهام مثل تحليل المشاعر، والتعرف على الكيانات المسمّاة، والترجمة الآلية.
+- **LLMs (نماذج اللغة الكبيرة)** هي مجموعة فرعية قوية من نماذج NLP تتميّز بحجمها الضخم، وبيانات التدريب الموسعة، وقدرتها على أداء مجموعة واسعة من مهام اللغة بحد أدنى من التدريب الخاص بالمهمة. نماذج مثل سلسلة Llama أو GPT أو Claude هي أمثلة على LLMs التي أحدثت ثورة في ما هو ممكن في NLP.
+
+طوال هذه الدورة، ستتعلم عن كل من مفاهيم NLP التقليدية وتقنيات LLM المتطورة، لأن فهم أسس NLP أمر بالغ الأهمية للعمل بفعالية مع LLMs.
+
+## ماذا تتوقع؟[[what-to-expect]]
+
+إليك نظرة عامة موجزة على الدورة:
+
+<div class="flex justify-center">
+<img class="block dark:hidden" src="https://huggingface.co/datasets/huggingface-course/documentation-images/resolve/main/en/chapter1/summary.svg" alt="Brief overview of the chapters of the course.">
+<img class="hidden dark:block" src="https://huggingface.co/datasets/huggingface-course/documentation-images/resolve/main/en/chapter1/summary-dark.svg" alt="Brief overview of the chapters of the course.">
+</div>
+
+- الفصول 1 إلى 4 تقدّم مقدمة إلى المفاهيم الرئيسية لمكتبة 🤗 Transformers. بحلول نهاية هذا الجزء من الدورة، ستكون معتادًا على كيفية عمل نماذج Transformer وستعرف كيفية استخدام نموذج من [Hugging Face Hub](https://huggingface.co/models)، وضبطه (fine-tune) على مجموعة بيانات، ومشاركة نتائجك على Hub!
+- الفصول 5 إلى 8 تعلّم أساسيات 🤗 Datasets و 🤗 Tokenizers قبل الغوص في مهام NLP الكلاسيكية وتقنيات LLM. بحلول نهاية هذا الجزء، ستكون قادرًا على التعامل مع أكثر تحديات معالجة اللغة شيوعًا بمفردك.
+- الفصل 9 يتجاوز NLP ليغطي كيفية بناء ومشاركة عروض توضيحية (demos) لنماذجك على 🤗 Hub. بحلول نهاية هذا الجزء، ستكون جاهزًا لعرض تطبيق 🤗 Transformers الخاص بك للعالم!
+- الفصول 10 إلى 12 تغوص في مواضيع LLM المتقدمة مثل الضبط الدقيق (fine-tuning)، وجمع مجموعات بيانات عالية الجودة، وبناء نماذج استدلال (reasoning).
+
+هذه الدورة:
+
+* تتطلب معرفة جيدة بـ Python
+* من الأفضل أخذها بعد دورة تمهيدية في التعلم العميق، مثل [fast.ai's](https://www.fast.ai/) [Practical Deep Learning for Coders](https://course.fast.ai/) أو أحد البرامج التي طورتها [DeepLearning.AI](https://www.deeplearning.ai/)
+* لا تتوقع معرفة مسبقة بـ [PyTorch](https://pytorch.org/) أو [TensorFlow](https://www.tensorflow.org/)، على الرغم من أن بعض الإلمام بأي منهما سيساعد
+
+بعد إكمال هذه الدورة، نوصي بالاطلاع على [Natural Language Processing Specialization](https://www.coursera.org/specializations/natural-language-processing?utm_source=deeplearning-ai&utm_medium=institutions&utm_campaign=20211011-nlp-2-hugging_face-page-nlp-refresh) من DeepLearning.AI، الذي يغطي مجموعة واسعة من نماذج NLP التقليدية مثل naive Bayes و LSTMs التي تستحق المعرفة.
+
+## من نحن؟[[who-are-we]]
+
+عن المؤلفين:
+
+[**Abubakar Abid**](https://huggingface.co/abidlabs) أكمل الدكتوراه في Stanford في التعلم الآلي التطبيقي. خلال الدكتوراه، أسس [Gradio](https://github.com/gradio-app/gradio)، وهي مكتبة Python مفتوحة المصدر استُخدمت لبناء أكثر من 600,000 عرض توضيحي للتعلم الآلي. تم الاستحواذ على Gradio من قبل Hugging Face، حيث يعمل Abubakar الآن كقائد فريق التعلم الآلي.
+
+[**Ben Burtenshaw**](https://huggingface.co/burtenshaw) هو مهندس تعلم آلي في Hugging Face. أكمل الدكتوراه في معالجة اللغة الطبيعية في University of Antwerp، حيث طبّق نماذج Transformer ل生成 قصص للأطفال بهدف تحسين مهارات القراءة. منذ ذلك الحين، ركّز على المواد التعليمية والأدوات للمجتمع الأوسع.
+
+[**Matthew Carrigan**](https://huggingface.co/Rocketknight1) هو مهندس تعلم آلي في Hugging Face. يعيش في Dublin, Ireland وعمل سابقًا كمهندس ML في Parse.ly وقبل ذلك كباحث ما بعد الدكتوراه في Trinity College Dublin. لا يعتقد أننا سنصل إلى AGI بتوسيع البنى الحالية، لكنه يحمل آمالًا كبيرة في خلود الروبوتات.
+
+[**Lysandre Debut**](https://huggingface.co/lysandre) هو مهندس تعلم آلي في Hugging Face وعمل على مكتبة 🤗 Transformers منذ المراحل الأولى من التطوير. هدفه هو جعل NLP متاحًا للجميع من خلال تطوير أدوات ذات API بسيط جدًا.
+
+[**Sylvain Gugger**](https://huggingface.co/sgugger) هو مهندس بحوث في Hugging Face وأحد المشرفين الأساسيين على مكتبة 🤗 Transformers. سابقًا كان عالم بحوث في fast.ai، وشارك في كتابة _[Deep Learning for Coders with fastai and PyTorch](https://learning.oreilly.com/library/view/deep-learning-for/9781492045519/)_ مع Jeremy Howard. التركيز الرئيسي لبحثه هو جعل التعلم العميق أكثر إمكانية، من خلال تصميم وتحسين تقنيات تسمح للنماذج بالتدريب بسرعة على موارد محدودة.
+
+[**Dawood Khan**](https://huggingface.co/dawoodkhan82) هو مهندس تعلم آلي في Hugging Face. من NYC وتخرج من New York University دراسة Computer Science. بعد العمل كمهندس iOS لبضع سنوات، ترك Dawood لبدء Gradio مع مؤسسيه المشاركين. تم الاستحواذ على Gradio في النهاية من قبل Hugging Face.
+
+[**Merve Noyan**](https://huggingface.co/merve) هي مدافعة عن المطورين في Hugging Face، تعمل على تطوير أدوات وبناء محتوى حولها لجعل التعلم الآلي متاحًا للجميع.
+
+[**Lucile Saulnier**](https://huggingface.co/SaulLu) هي مهندسة تعلم آلي في Hugging Face، تطور وتدعم استخدام الأدوات مفتوحة المصدر. وهي أيضًا منخرطة بنشاط في العديد من مشاريع البحث في مجال معالجة اللغة الطبيعية مثل التدريب التعاوني و BigScience.
+
+[**Lewis Tunstall**](https://huggingface.co/lewtun) هو مهندس تعلم آلي في Hugging Face، يركز على تطوير أدوات مفتوحة المصدر وجعلها متاحة للمجتمع الأوسع. وهو أيضًا مؤلف مشارك لكتاب O'Reilly [Natural Language Processing with Transformers](https://www.oreilly.com/library/view/natural-language-processing/9781098136789/).
+
+[**Leandro von Werra**](https://huggingface.co/lvwerra) هو مهندس تعلم آلي في فريق مفتوح المصدر في Hugging Face وهو أيضًا مؤلف مشارك لكتاب O'Reilly [Natural Language Processing with Transformers](https://www.oreilly.com/library/view/natural-language-processing/9781098136789/). لديه عدة سنوات من الخبرة في الصناعة في إدخال مشاريع NLP إلى الإنتاج من خلال العمل عبر كامل مكدس التعلم الآلي.
+
+## FAQ[[faq]]
+
+إليك بعض الإجابات عن الأسئلة الشائعة:
+
+- **هل أخذ هذه الدورة يؤدي إلى شهادة؟**
+حاليًا ليس لدينا أي شهادة لهذه الدورة. ومع ذلك، نحن نعمل على برنامج شهادات لمنظومة Hugging Face -- ترقب!
+
+- **كم من الوقت يجب أن أ dành لهذه الدورة؟**
+تم تصميم كل فصل في هذه الدورة ليُكمل في أسبوع واحد، مع ما يقارب 6-8 ساعات من العمل في الأسبوع. ومع ذلك، يمكنك أخذ الوقت الذي تحتاجه لإكمال الدورة.
+
+- **أين يمكنني طرح سؤال إذا كان لدي واحد؟**
+إذا كان لديك سؤال حول أي قسم من الدورة، فقط انقر على لافتة "*Ask a question*" في أعلى الصفحة ليتم إعادة توجيهك تلقائيًا إلى القسم الصحيح من [منتديات Hugging Face](https://discuss.huggingface.co/):
+
+<img src="https://huggingface.co/datasets/huggingface-course/documentation-images/resolve/main/en/chapter1/forum-button.png" alt="Link to the Hugging Face forums" width="75%">
+
+لاحظ أن قائمة [project ideas](https://discuss.huggingface.co/c/course/course-event/25) متاحة أيضًا على المنتديات إذا كنت ترغب في التمرن أكثر بعد إكمال الدورة.
+
+- **أين يمكنني الحصول على كود الدورة؟**
+لكل قسم، انقر على اللافتة في أعلى الصفحة لتشغيل الكود في Google Colab أو Amazon SageMaker Studio Lab:
+
+<img src="https://huggingface.co/datasets/huggingface-course/documentation-images/resolve/main/en/chapter1/notebook-buttons.png" alt="Link to the Hugging Face course notebooks" width="75%">
+
+دفاتر Jupyter التي تحتوي على كل كود الدورة مستضافة في مستودع [`huggingface/notebooks`](https://github.com/huggingface/notebooks). إذا كنت ترغب في توليدها محليًا، راجع التعليمات في مستودع [`course`](https://github.com/huggingface/course#-jupyter-notebooks) على GitHub.
+
+- **كيف يمكنني المساهمة في الدورة؟**
+هناك العديد من الطرق للمساهمة في الدورة! إذا وجدت خطأ مطبعي أو bug، يرجى فتح issue على مستودع [`course`](https://github.com/huggingface/course). إذا كنت ترغب في المساعدة في ترجمة الدورة إلى لغتك الأم، راجع التعليمات [هنا](https://github.com/huggingface/course#translating-the-course-into-your-language).
+
+- ** ما هي الخيارات التي اتُخذت لكل ترجمة؟**
+لكل ترجمة glossary وملف `TRANSLATING.txt` يوضح الخيارات التي اتُخذت للمصطلحات التقنية في التعلم الآلي وما إلى ذلك. يمكنك العثور على مثال للألمانية [هنا](https://github.com/huggingface/course/blob/main/chapters/de/TRANSLATING.txt).
+
+- **هل يمكنني إعادة استخدام هذه الدورة؟**
+بالطبع! الدورة منشورة تحت ترخيص Apache 2 (permissive) [Apache 2 license](https://www.apache.org/licenses/LICENSE-2.0.html). هذا يعني أنك يجب أن تمنح الائتمان المناسب، وتوفير رابط إلى الترخيص، والإشارة إلى ما إذا تم إجراء تغييرات. يمكنك القيام بذلك بأي طريقة معقولة، ولكن ليس بأي طريقة توحي بأن مرخّص الترخيص يؤيدك أو استخدامك. إذا كنت ترغب في الاستشهاد بالدورة، يرجى استخدام BibTeX التالي:
+
+```
+@misc{huggingfacecourse,
+  author = {Hugging Face},
+  title = {The Hugging Face Course, 2022},
+  howpublished = "\url{https://huggingface.co/course}",
+  year = {2022},
+  note = "[Online; accessed <today>]"
+}
+```
+
+## اللغات والترجمات[[languages-and-translations]]
+
+بفضل مجتمعنا الرائع، الدورة متاحة بلغات عديدة beyond English 🔥! راجع الجدول أدناه لرؤية اللغات المتاحة ومن ساهم في الترجمات:
+
+| Language                                                                      | Authors                                                                                                                                                                                                                                                                                                                                                  |
+|:------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [French](https://huggingface.co/course/fr/chapter1/1)                         | [@lbourdois](https://github.com/lbourdois), [@ChainYo](https://github.com/ChainYo), [@melaniedrevet](https://github.com/melaniedrevet), [@abdouaziz](https://github.com/abdouaziz)                                                                                                                                                                       |
+| [Vietnamese](https://huggingface.co/course/vi/chapter1/1)                     | [@honghanhh](https://github.com/honghanhh)                                                                                                                                                                                                                                                                                                               |
+| [Chinese (simplified)](https://huggingface.co/course/zh-CN/chapter1/1)        | [@zhlhyx](https://github.com/zhlhyx), [petrichor1122](https://github.com/petrichor1122), [@yaoqih](https://github.com/yaoqih)                                                                                                                                                                                                                    |
+| [Bengali](https://huggingface.co/course/bn/chapter1/1) (WIP)                  | [@avishek-018](https://github.com/avishek-018), [@eNipu](https://github.com/eNipu)                                                                                                                                                                                                                                                                       |
+| [German](https://huggingface.co/course/de/chapter1/1) (WIP)                   | [@JesperDramsch](https://github.com/JesperDramsch), [@MarcusFra](https://github.com/MarcusFra), [@fabridamicelli](https://github.com/fabridamicelli)                                                                                                                                                                                                     |
+| [Spanish](https://huggingface.co/course/es/chapter1/1) (WIP)                  | [@camartinezbu](https://github.com/camartinezbu), [@munozariasjm](https://github.com/munozariasjm), [@fordaz](https://github.com/fordaz)                                                                                                                                                                                                                 |
+| [Persian](https://huggingface.co/course/fa/chapter1/1) (WIP)                  | [@jowharshamshiri](https://github.com/jowharshiri), [@schoobani](https://github.com/schoobani)                                                                                                                                                                                                                                                       |
+| [Gujarati](https://huggingface.co/course/gu/chapter1/1) (WIP)                 | [@pandyaved98](https://github.com/pandyaved98)                                                                                                                                                                                                                                                                                                           |
+| [Hebrew](https://huggingface.co/course/he/chapter1/1) (WIP)                   | [@omer-dor](https://github.com/omer-dor)                                                                                                                                                                                                                                                                                                                 |
+| [Hindi](https://huggingface.co/course/hi/chapter1/1) (WIP)                    | [@pandyaved98](https://github.com/pandyaved98)                                                                                                                                                                                                                                                                                                           |
+| [Bahasa Indonesia](https://huggingface.co/course/id/chapter1/1) (WIP)         | [@gstdl](https://github.com/gstdl)                                                                                                                                                                                                                                                                                                                       |
+| [Italian](https://huggingface.co/course/it/chapter1/1) (WIP)                  | [@CaterinaBi](https://github.com/CaterinaBi), [@ClonedOne](https://github.com/ClonedOne),    [@Nolanogenn](https://github.com/Nolanogenn), [@EdAbati](https://github.com/EdAbati), [@gdacciaro](https://github.com/gdacciaro)                                                                                                                            |
+| [Japanese](https://huggingface.co/course/ja/chapter1/1) (WIP)                 | [@hiromu166](https://github.com/@hiromu166), [@younesbelkada](https://github.com/@younesbelkada), [@HiromuHota](https://github.com/@HiromuHota)                                                                                                                                                                                                          |
+| [Korean](https://huggingface.co/course/ko/chapter1/1) (WIP)                   | [@Doohae](https://github.com/Doohae), [@wonhyeongseo](https://github.com/wonhyeongseo), [@dlfrnaos19](https://github.com/dlfrnaos19)                                                                                                                                                                                                                     |
+| [Portuguese](https://huggingface.co/course/pt/chapter1/1) (WIP)               | [@johnnv1](https://github.com/johnnv1), [@victorescosta](https://github.com/victorescosta), [@LincolnVS](https://github.com/LincolnVS)                                                                                                                                                                                                                   |
+| [Russian](https://huggingface.co/course/ru/chapter1/1) (WIP)                  | [@pdumin](https://github.com/pdumin), [@svv73](https://github.com/svv73)                                                                                                                                                                                                                                                                                 |
+| [Thai](https://huggingface.co/course/th/chapter1/1) (WIP)                     | [@peeraponw](https://github.com/peeraponw), [@a-krirk](https://github.com/a-krirk), [@jomariya23156](https://github.com/jomariya23156), [@ckingkan](https://github.com/ckingkan)                                                                                                                                                                         |
+| [Turkish](https://huggingface.co/course/tr/chapter1/1) (WIP)                  | [@tanersekmen](https://github.com/tanersekmen), [@mertbozkir](https://github.com/mertbozkir), [@ftarlaci](https://github.com/ftarlaci), [@akkasayaz](https://github.com/akkasayaz)                                                                                                                                                                       |
+| [Chinese (traditional)](https://huggingface.co/course/zh-TW/chapter1/1) (WIP) | [@davidpeng86](https://github.com/davidpeng86)                                                                                                                                                                                                                                                                                                           |
+
+For some languages, the [course YouTube videos](https://youtube.com/playlist?list=PLo2EIpI_JMQvWfQndUesu0nPBAtZ9gP1o) have subtitles in the language. You can enable them by first clicking the _CC_ button in the bottom right corner of the video. Then, under the settings icon ⚙️, you can select the language you want by selecting the _Subtitles/CC_ option.
+
+<img src="https://huggingface.co/datasets/huggingface-course/documentation-images/resolve/main/en/chapter1/subtitles.png" alt="Activating subtitles for the Hugging Face course YouTube videos" width="75%">
+
+> [!TIP]
+> Don't see your language in the above table or you'd like to contribute to an existing translation? You can help us translate the course by following the instructions <a href="https://github.com/huggingface/course#translating-the-course-into-your-language">here</a>.
+
+## Let's go 🚀
+
+Are you ready to roll? In this chapter, you will learn:
+
+* How to use the `pipeline()` function to solve NLP tasks such as text generation and classification
+* About the Transformer architecture
+* How to distinguish between encoder, decoder, and encoder-decoder architectures and use cases
+
+</div>
+EOF
